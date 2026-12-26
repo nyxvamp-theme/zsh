@@ -1,5 +1,5 @@
 # Nyxvamp Veil Theme (for zsh-syntax-highlighting)
-# Author: zoedsoupe <zoey.spessanha@zeetech.io>
+# Author: zoedsoupe <zoey@zeetech.io>
 # Theme inspired by transfem emo aesthetics - special for wolf girls 🐺
 #
 # Paste this files contents inside your ~/.zshrc before you activate zsh-syntax-highlighting
